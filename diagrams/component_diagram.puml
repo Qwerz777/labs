@@ -1,0 +1,10 @@
+@startuml
+package "Embedded System" {
+  [Sensor Module]
+  [Controller Unit]
+  [Communication Module]
+}
+
+[Sensor Module] --> [Controller Unit]
+[Controller Unit] --> [Communication Module]
+@enduml

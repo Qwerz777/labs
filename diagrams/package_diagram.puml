@@ -1,0 +1,11 @@
+@startuml
+package "Device" {
+  class Sensor
+  class Controller
+}
+
+package "Communication" {
+  class UART
+  class SPI
+}
+@enduml
