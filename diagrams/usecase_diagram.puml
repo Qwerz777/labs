@@ -1,7 +1,0 @@
-@startuml
-actor User
-actor Admin
-
-User --> (View Data)
-Admin --> (Configure Device)
-@enduml

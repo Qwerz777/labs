@@ -1,6 +1,0 @@
-@startuml
-actor User
-participant "Microcontroller" as MCU
-User -> MCU : Send command
-MCU -> User : Acknowledge
-@enduml
